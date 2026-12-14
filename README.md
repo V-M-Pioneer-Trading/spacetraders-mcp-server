@@ -76,17 +76,12 @@ npm run build
 npm run start
 ```
 
-## Regenerate API client
+## SpaceTraders client
 
-The typed SpaceTraders client is generated from:
-
-`..\spacetraders-api-docs\reference\SpaceTraders.json`
-
-Run:
-
-```bash
-npm run generate:client
-```
+The SpaceTraders client is hand-written in `src/spacetraders-api.ts`; nothing is
+generated. The live OpenAPI spec is served by the game server at
+`https://api.spacetraders.io/v2/documentation/json`. The GitHub repo
+`SpaceTradersAPI/api-docs` has not been updated since 2025-04 and lags it.
 
 ## Validate
 
